@@ -1,0 +1,159 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tres flores para ti 🌷</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="stars" id="stars"></div>
+
+    <main class="scene">
+
+        <div class="message" id="message">
+            <h1>Para ti, mi flor más bonita <span>♥</span></h1>
+            <p>Tres flores, un solo corazón.</p>
+        </div>
+
+        <div class="bouquet" id="bouquet">
+
+            <svg class="flower-svg" viewBox="0 0 600 750"
+                 xmlns="http://www.w3.org/2000/svg">
+
+                <defs>
+                    <linearGradient id="stemColor" x1="0" y1="0" x2="1" y2="0">
+                        <stop offset="0%" stop-color="#174728"/>
+                        <stop offset="50%" stop-color="#75c878"/>
+                        <stop offset="100%" stop-color="#174728"/>
+                    </linearGradient>
+
+                    <linearGradient id="leafColor" x1="0" y1="0" x2="1" y2="1">
+                        <stop offset="0%" stop-color="#c5ed9c"/>
+                        <stop offset="50%" stop-color="#55a65d"/>
+                        <stop offset="100%" stop-color="#174728"/>
+                    </linearGradient>
+
+                    <linearGradient id="pinkBack" x1="0" y1="0" x2="1" y2="1">
+                        <stop offset="0%" stop-color="#fff5f8"/>
+                        <stop offset="45%" stop-color="#f5a8c2"/>
+                        <stop offset="100%" stop-color="#c94d7c"/>
+                    </linearGradient>
+
+                    <linearGradient id="pinkLeft" x1="0" y1="0" x2="1" y2="1">
+                        <stop offset="0%" stop-color="#fff0f5"/>
+                        <stop offset="50%" stop-color="#f9b5ce"/>
+                        <stop offset="100%" stop-color="#d45c89"/>
+                    </linearGradient>
+
+                    <linearGradient id="pinkRight" x1="0" y1="0" x2="1" y2="1">
+                        <stop offset="0%" stop-color="#ffe8f0"/>
+                        <stop offset="50%" stop-color="#ed83aa"/>
+                        <stop offset="100%" stop-color="#b9366d"/>
+                    </linearGradient>
+
+                    <linearGradient id="pinkCenter" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0%" stop-color="#fff7fa"/>
+                        <stop offset="50%" stop-color="#f8b2ca"/>
+                        <stop offset="100%" stop-color="#d45080"/>
+                    </linearGradient>
+
+                    <linearGradient id="ribbonColor" x1="0" y1="0" x2="1" y2="1">
+                        <stop offset="0%" stop-color="#ffd6e5"/>
+                        <stop offset="50%" stop-color="#e875a1"/>
+                        <stop offset="100%" stop-color="#b84475"/>
+                    </linearGradient>
+                </defs>
+
+                <!-- TALLOS -->
+                <g class="stems">
+                    <path class="stem" d="M300 620 Q205 460 190 245"/>
+                    <path class="stem" d="M300 620 Q300 400 300 175"/>
+                    <path class="stem" d="M300 620 Q395 460 410 245"/>
+                </g>
+
+                <!-- HOJAS -->
+                <g class="leaves">
+                    <path class="leaf" d="M285 550 Q155 465 125 370 Q240 405 285 550Z"/>
+                    <path class="leaf" d="M305 575 Q440 465 475 365 Q360 415 305 575Z"/>
+                    <path class="leaf" d="M290 480 Q205 355 165 330 Q205 440 290 480Z"/>
+                    <path class="leaf" d="M310 485 Q395 355 445 325 Q410 440 310 485Z"/>
+                    <path class="leaf" d="M295 600 Q210 555 195 485 Q275 510 295 600Z"/>
+                    <path class="leaf" d="M305 600 Q390 555 405 485 Q325 510 305 600Z"/>
+                </g>
+
+                <!-- TULIPÁN IZQUIERDO -->
+                <g class="flower flower-one" transform="translate(190 245) scale(.88)">
+                    <path class="petal petal-back"
+                        d="M0 0 C-48 -35 -48 -130 -18 -175 Q0 -195 18 -175 C48 -130 48 -35 0 0Z"
+                        fill="url(#pinkBack)"/>
+                    <path class="petal petal-left"
+                        d="M-5 0 C-85 -10 -110 -85 -85 -140 Q-60 -175 -35 -115 Q-20 -55 -5 0Z"
+                        fill="url(#pinkLeft)"/>
+                    <path class="petal petal-right"
+                        d="M5 0 C85 -10 110 -85 85 -140 Q60 -175 35 -115 Q20 -55 5 0Z"
+                        fill="url(#pinkRight)"/>
+                    <path class="petal petal-center"
+                        d="M-45 -5 Q-40 -115 0 -155 Q40 -115 45 -5 Q0 15 -45 -5Z"
+                        fill="url(#pinkCenter)"/>
+                    <path d="M-22 -120 Q-15 -75 -12 -45"
+                        stroke="#fff7fa" stroke-width="4" opacity=".45" fill="none"/>
+                </g>
+
+                <!-- TULIPÁN CENTRAL -->
+                <g class="flower flower-two" transform="translate(300 175) scale(1.05)">
+                    <path class="petal petal-back"
+                        d="M0 0 C-48 -35 -48 -130 -18 -175 Q0 -195 18 -175 C48 -130 48 -35 0 0Z"
+                        fill="url(#pinkBack)"/>
+                    <path class="petal petal-left"
+                        d="M-5 0 C-85 -10 -110 -85 -85 -140 Q-60 -175 -35 -115 Q-20 -55 -5 0Z"
+                        fill="url(#pinkLeft)"/>
+                    <path class="petal petal-right"
+                        d="M5 0 C85 -10 110 -85 85 -140 Q60 -175 35 -115 Q20 -55 5 0Z"
+                        fill="url(#pinkRight)"/>
+                    <path class="petal petal-center"
+                        d="M-45 -5 Q-40 -115 0 -155 Q40 -115 45 -5 Q0 15 -45 -5Z"
+                        fill="url(#pinkCenter)"/>
+                    <path d="M-22 -120 Q-15 -75 -12 -45"
+                        stroke="#fff7fa" stroke-width="4" opacity=".45" fill="none"/>
+                </g>
+
+                <!-- TULIPÁN DERECHO -->
+                <g class="flower flower-three" transform="translate(410 245) scale(.88)">
+                    <path class="petal petal-back"
+                        d="M0 0 C-48 -35 -48 -130 -18 -175 Q0 -195 18 -175 C48 -130 48 -35 0 0Z"
+                        fill="url(#pinkBack)"/>
+                    <path class="petal petal-left"
+                        d="M-5 0 C-85 -10 -110 -85 -85 -140 Q-60 -175 -35 -115 Q-20 -55 -5 0Z"
+                        fill="url(#pinkLeft)"/>
+                    <path class="petal petal-right"
+                        d="M5 0 C85 -10 110 -85 85 -140 Q60 -175 35 -115 Q20 -55 5 0Z"
+                        fill="url(#pinkRight)"/>
+                    <path class="petal petal-center"
+                        d="M-45 -5 Q-40 -115 0 -155 Q40 -115 45 -5 Q0 15 -45 -5Z"
+                        fill="url(#pinkCenter)"/>
+                    <path d="M-22 -120 Q-15 -75 -12 -45"
+                        stroke="#fff7fa" stroke-width="4" opacity=".45" fill="none"/>
+                </g>
+
+                <!-- LAZO -->
+                <g class="ribbon">
+                    <path d="M290 570 C225 525 205 565 240 600 Q265 615 295 580Z"
+                        fill="url(#ribbonColor)"/>
+                    <path d="M310 570 C375 525 395 565 360 600 Q335 615 305 580Z"
+                        fill="url(#ribbonColor)"/>
+                    <ellipse cx="300" cy="575" rx="18" ry="20" fill="#e875a1"/>
+                    <path d="M295 590 L275 650 L300 630 L315 650 L305 590Z"
+                        fill="url(#ribbonColor)"/>
+                </g>
+
+            </svg>
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
